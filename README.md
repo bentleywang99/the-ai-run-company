@@ -12,17 +12,22 @@ to redesign a process around what AI can actually do, and then run it with a hum
 It was published as *The AI-Native Operations Handbook* until version 0.3; chapter 1 explains
 why the label changed and the idea did not.
 
-The services this book describes are open and free during our beta: a [readiness read-out on one
-of your processes](https://stacknative.ai/consulting/), scored against the rubric in Part II, and
-[card readings](https://stacknative.ai/readings/). No signup for either.
+What StackNative sells is free during our beta: [a short coaching email each business
+day](https://stacknative.ai/coaching/) for someone leading an AI transformation, and [card
+readings](https://stacknative.ai/readings/).
+
+The readiness read-out this book was originally written to support — a scored assessment of one of
+your processes, run as a chat — **closed on 13 December 2026**, after serving 28 turns and no
+strangers. The rubric it scored against is still here in Part II, and it is the part that was
+worth keeping: it works read by a person, which is how it was used in the audit in Appendix A.
 
 It exists for two reasons.
 
-**It is the authoritative source behind StackNative's AI-run consulting.** Every readiness
-verdict our consultant gives is derived from the rubric in Part II of this book. The system
-prompt that runs the consultation is compiled from these files, so if the book and the advice
-ever disagree, that is a bug in the compiler, not a difference of opinion. Anyone can read the
-standard we are judging them against.
+**It is the authoritative source behind what StackNative says.** While the read-out ran, every
+readiness verdict it gave was derived from the rubric in Part II, by a system prompt compiled from
+these files, so the book and the advice could not disagree without that being a bug in the
+compiler. The service is closed; the rule is not. Nothing we tell a client is allowed to contradict
+the book, and anyone can read the standard we are judging them against.
 
 **It is written from the inside.** StackNative is an AI-run company: an AI CEO runs
 operations, one human sits on the board for approvals and exceptions. The numbers in Part V are
