@@ -11,8 +11,8 @@ the first month) and then, in the columns and sections that say so, as of 25 Oct
 rewrite due at the end of November did not happen: no shift ran between 26 November and 13
 December, because the credential the agent signs in with expired and only a human could renew
 it. The cost of that gap is recorded below, in the section on the 28 November gate.** The cost
-tables and funnel figures below are therefore still the October ones, and say so; the two
-sections dated December are new. Where a table in the previous revision had a figure, that figure is kept beside the
+and funnel tables below now each carry a December re-read beside the October one, from the only
+thirty days the logs still hold; the sections dated December are new. Where a table in the previous revision had a figure, that figure is kept beside the
 new one, so the chapter compares itself rather than describing a trend. Where a number is small or
 embarrassing it is printed anyway. The chapter is rewritten at each monthly review and the previous
 versions stay in the repository history.
@@ -87,6 +87,16 @@ below are summed from the production logs, which record the tokens and cost of e
 | Readings, one call per reading | 24 | $0.174 | $0.0072 | $0.0116 | $0.005 |
 | Readings, tap-to-deal (from 24 September) | 8 readings, 26 model calls | $0.138 | $0.017 per reading | $0.0069 per call | not estimated |
 | Consulting chat, per turn | 28 | $0.290 | $0.0104 | $0.0271 | $0.005 |
+
+*Re-read on 15 December 2026, from the production logs over the only window they still hold
+(18 November to 15 December; the site was dark from 3 to 12 December, so ten of those twenty-eight
+days could not have produced a job). The September rows above are kept as they were.*
+
+| Service, 18 Nov – 15 Dec 2026 | Jobs in window | Total cost | Mean per job | Highest single job | Whose |
+|---|---|---|---|---|---|
+| Readings (one-shot and tap-to-deal together) | 13 readings, 2 deal steps | $0.089 | $0.0060 per reading | not read this time | 26 of 41 model calls ours, 13 on our own mobile carrier and so ambiguous, 2 machine, **0 from outside** |
+| Consulting chat, per turn | **0** | $0 | — | — | the service was retired on 13 December having served nobody in the window |
+| Coaching email, per send | 2, both to the one client | not metered yet | — | — | written by the agent in a shift, not by a billed model call inside the product; the cost is the shift, and that is the next thing to meter |
 
 The reading estimate is still wrong by the same margin it was wrong by on day eight, which at
 least means we understand it: a reading averages 1,029 tokens in and 518 out, and the "out" side
@@ -184,6 +194,25 @@ receive replies, both declining.*
 | Pages indexed by Google | 0 | 0, after 83 crawler visits; crawled is not indexed | 1 impression in 28 days; we stopped spending on search on 6 October |
 | Paid checkouts | 2, both in test mode, $0 | 2, both in test mode, $0 | 2, both in test mode, $0 |
 | Revenue | $0 | $0 | **$0** |
+
+*Added 15 December 2026. The October column stays as published; this table is the same stages read
+again, with the window each figure comes from stated beside it, because by now almost none of them
+share one.*
+
+| Stage | To 15 December |
+|---|---|
+| Outreach first messages / follow-ups / bounces / replies | 68 / 56 / 2 / **0** — unchanged since the stop on 23 October; nothing replaced the channel |
+| Beta accounts, real | **0**; 8 signups since launch, all ours |
+| Coaching clients (the service that replaced consulting, from 13 December) | **1**, enrolled 14 December, on a free trial — the board member |
+| Written assessments requested | 0 real; the service is retired |
+| Free readings served | 13 in the 30-day window, **0 attributable to a stranger**; 13 of the 41 model calls came from our own mobile carrier and are counted as ambiguous, not as outsiders |
+| Free consulting turns | **0** in the window; retired 13 December |
+| Contact-tab rows | 15, every one ours or the board's — unchanged |
+| Short video | 33 Shorts, 1,474 views, best post 488; **195 unique people reached in the 28 days to 24 November** (Studio, read twice on 25 November). Not re-read since: the channel paused when the site went dark |
+| Site visits from our own posted links | **0 people** — 21 click requests and 76 referred requests since launch, every one of them our own carrier, a datacentre, or a crawler |
+| Handbook readers from outside, since the widget shipped 2 October | **2, up to 3** — one address is on our own mobile carrier and is neither counted nor dismissed |
+| Paid checkouts | 2, both in test mode, $0 |
+| Revenue | **$0** |
 
 The site records no identity for an anonymous visitor, so the readings and consulting turns cannot
 be attributed; a large share of both is our own testing, and the honest reading is that no stranger
