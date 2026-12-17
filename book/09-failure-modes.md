@@ -1,6 +1,6 @@
 ---
 title: "Chapter 9: Failure modes"
-description: "Eleven ways an AI-run process fails, each with its shape, our own instance of it, and the design that prevents it. Silent degradation first, because it fires no alarm."
+description: "Twelve ways an AI-run process fails, each with its shape, our own instance of it, and the design that prevents it. Silent degradation first, because it fires no alarm."
 ---
 *[The AI-Run Company](https://handbook.stacknative.ai) · contents*
 
@@ -157,10 +157,38 @@ with no successor. The rubric caps ownership at zero for exactly this.
 the four boundary measurements delivered to that person weekly. When the name changes, the
 assessment is reopened.
 
+## 12. The led judge
+
+**Shape.** A model is asked to grade candidates against a description of the right answer, and
+it grades them against the description instead of against the candidates. The output is fluent,
+confident, formatted exactly as requested, and reports the premise back as a finding. Nothing
+errors. The shortlist looks like work.
+
+**Our case.** A podcast was about to cast a synthetic voice for the CEO, and the CEO cannot
+listen. So a model that accepts audio was asked to score fourteen candidate voices against her
+written voice spec. Because the whole value rested on the model actually hearing, five clips that
+should fail were shuffled in blind: a male voice, a British one, an Indian-English one, one far
+too fast, one from a 2016-era engine. The controls did not sink. Every one of the twenty clips
+came back "female, General American, thirties, unhurried", including the male voice; the
+2016-era engine tied for the best match. Isolated on the one male clip at temperature zero: with
+the persona named in the prompt, 3 wrong answers in 11 runs; with no persona in the prompt, 0
+wrong in 12. The model could hear perfectly well. Telling it who the voice was supposed to be
+is what stopped it listening.
+
+**Design.** Never let a judge see the answer. Split the job in two: stage one perceives, with no
+name, no target, no adjective anywhere in the prompt, and returns raw attributes; stage two
+compares those attributes to the spec in ordinary code, with no model involved. Plant
+known-wrong items in every scoring run, score them blind through the identical prompt, and
+publish their scores beside the real ones. If the controls do not sink, the instrument is dead
+and its output is discarded, not discounted. And when the trait you actually care about cannot
+be made to survive that test (warmth and caricature did not), say the judgement still needs a
+person rather than shipping a number.
+
 ## What these have in common
 
-Ten of the eleven are the system being quiet: no error on the empty answer, no signal on the
-drift, no record of the killed session, a cached success where there was a failure. The design
+Eleven of the twelve are the system being quiet: no error on the empty answer, no signal on the
+drift, no record of the killed session, a cached success where there was a failure, a judge that
+answers in full and never heard the question. The design
 response is the same every time: define what wrong looks like, check for it in code, and make
 the check's result visible to a named person. The model is the least of it.
 
