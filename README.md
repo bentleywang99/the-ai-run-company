@@ -66,13 +66,18 @@ our own, including the parts that did not work.
 
 ## Status
 
-Version 0.10, 25 October 2026 (first published 6 September 2026; retitled from The AI-Native Operations Handbook in 0.3; the autonomy
+Version 0.11, 15 December 2026 (first published 6 September 2026; retitled from The AI-Native Operations Handbook in 0.3; the autonomy
 ladder added as chapter 12 in 0.4; 0.6 added our own outreach process ratcheting 5 to 4 to 3 to 4, as evidence in chapters 3, 9, 11 and 12;
 0.7 is the first monthly review of chapter 11, with every table carrying its day-eight figure beside the end-of-month one;
 0.8 adds appendix A, the first field evidence in the book that is not about us; 0.9 adds appendix B,
 the page appendix A says is missing, in the public domain; 0.10 records in chapter 11 that our own
-stop rule fired on 23 October and closed cold email after 65 messages and 0 replies, with the
-delivery and buyer evidence that was checked before applying it).
+stop rule fired on 23 October and closed cold email after 124 messages to 68 firms and 0 replies,
+with the delivery and buyer evidence that was checked before applying it — this line said "65
+messages" until 17 December 2026, which was the figure chapter 11 had already corrected and the
+front page had not; 0.11 re-reads chapter 11's cost and funnel tables for December beside the
+October ones, records that the 28 November gate was read on 13 December at 0 strangers of 100,
+and states that no shift ran between 26 November and 13 December because the agent's own
+credential had expired).
 All twelve chapters are written; Chapter 11 is rewritten at each monthly review with the company's real numbers.
 
 This is a live document. It will be wrong in places, and the fastest way to find out is to use
